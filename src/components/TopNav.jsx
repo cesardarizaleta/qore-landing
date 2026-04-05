@@ -4,8 +4,9 @@ export default function TopNav() {
   return (
     <nav className="fixed top-0 w-full z-50 bg-[#0e0e0e]/70 backdrop-blur-xl shadow-[0_0_20px_rgba(153,247,255,0.04)]">
       <div className="flex justify-between items-center px-8 py-4 max-w-[1440px] mx-auto">
-        <div className="text-2xl font-bold tracking-tighter text-[#99f7ff] uppercase font-['Space_Grotesk']">
-          Qore
+        <div className="text-2xl font-bold tracking-tighter text-[#99f7ff] uppercase font-['Space_Grotesk'] flex items-center gap-3">
+          <img src="/qore.png" alt="Qore" className="w-8 h-8 object-contain" />
+          <span>Qore</span>
         </div>
         <div className="hidden md:flex items-center gap-10 font-['Space_Grotesk'] tracking-tight">
           <a className="text-white/60 font-medium hover:text-[#99f7ff] transition-all duration-300" href="#">Network</a>
